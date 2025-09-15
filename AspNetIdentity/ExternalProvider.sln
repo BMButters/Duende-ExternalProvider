@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{52FE7FA2-9648-4BB9-AFF4-64C0C9A97E44}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IdentityServerAspNetIdentity", "src\IdentityServerAspNetIdentity\IdentityServerAspNetIdentity.csproj", "{A74D4AEA-FB59-46F8-B7E7-EC0B65B2FBC5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		..\.gitignore = ..\.gitignore
+		Architecture.md = Architecture.md
+		Insert.sql = Insert.sql
+		..\README.md = ..\README.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Clients", "Clients", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp", "src\Clients\ConsoleApp\ConsoleApp.csproj", "{668D9D8D-79AF-8FD7-9B38-F0D019EFD889}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Apis", "Apis", "{859250E7-05E5-452F-971F-5329874CBC1F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherApi", "src\Apis\WeatherApi\WeatherApi.csproj", "{299B9F27-EEED-21EF-6446-2A60F19CAEBB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A74D4AEA-FB59-46F8-B7E7-EC0B65B2FBC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A74D4AEA-FB59-46F8-B7E7-EC0B65B2FBC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A74D4AEA-FB59-46F8-B7E7-EC0B65B2FBC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A74D4AEA-FB59-46F8-B7E7-EC0B65B2FBC5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{668D9D8D-79AF-8FD7-9B38-F0D019EFD889}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{668D9D8D-79AF-8FD7-9B38-F0D019EFD889}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{668D9D8D-79AF-8FD7-9B38-F0D019EFD889}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{668D9D8D-79AF-8FD7-9B38-F0D019EFD889}.Release|Any CPU.Build.0 = Release|Any CPU
+		{299B9F27-EEED-21EF-6446-2A60F19CAEBB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{299B9F27-EEED-21EF-6446-2A60F19CAEBB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{299B9F27-EEED-21EF-6446-2A60F19CAEBB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{299B9F27-EEED-21EF-6446-2A60F19CAEBB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A74D4AEA-FB59-46F8-B7E7-EC0B65B2FBC5} = {52FE7FA2-9648-4BB9-AFF4-64C0C9A97E44}
+		{02EA681E-C7D8-13C7-8484-4AC65E1B71E8} = {52FE7FA2-9648-4BB9-AFF4-64C0C9A97E44}
+		{668D9D8D-79AF-8FD7-9B38-F0D019EFD889} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{859250E7-05E5-452F-971F-5329874CBC1F} = {52FE7FA2-9648-4BB9-AFF4-64C0C9A97E44}
+		{299B9F27-EEED-21EF-6446-2A60F19CAEBB} = {859250E7-05E5-452F-971F-5329874CBC1F}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4A8B565B-B76C-44A4-AC85-EC8FCB8ABCE1}
+	EndGlobalSection
+EndGlobal
